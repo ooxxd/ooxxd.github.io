@@ -44,5 +44,14 @@
   "tags": ["Fuzzing", "Fuzzer", "Code Coverage"],
   "summary": "Fuzzing의 개념과 종류, Fuzzer의 동작 원리 및 여러 Fuzzer의 특징과 차이점을 정리한다.",
   "url": "/posts/fuzzing/"
+  },
+  {
+  "id": "ai-agent-permissions",
+  "title": "[논문리뷰] AI 에이전트의 데이터 접근 권한 자동화를 향하여",
+  "date": "2026-12-02",
+  "category": "논문/컨퍼런스",
+  "tags": ["Paper Review", "IEEE S&P", "AI Agent", "Access Control"],
+  "summary": "AI 에이전트의 데이터 접근 권한 자동화에 관한 IEEE S&P 2026 논문의 핵심 아이디어, 연구 방법론, 실험 결과 및 한계점을 정리한다.",
+  "url": "/posts/ai-agent-permissions/"
   }
 ]
