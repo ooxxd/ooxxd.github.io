@@ -53,5 +53,14 @@
   "tags": ["Paper Review", "IEEE S&P", "AI Agent", "Access Control"],
   "summary": "AI 에이전트의 데이터 접근 권한 자동화에 관한 IEEE S&P 2026 논문의 핵심 아이디어, 연구 방법론, 실험 결과 및 한계점을 정리한다.",
   "url": "/posts/ai-agent-permissions/"
-  }
+  },
+  {
+  "id": "broken-access-control",
+  "title": "[OWASP Top 10:2025] - Broken Access Control",
+  "date": "2026-12-03",
+  "category": "블로그/기술문서",
+  "tags": ["OWASP", "Web Security", "Broken Access Control", "IDOR"],
+  "summary": "OWASP Top 10:2025의 A01 Broken Access Control의 개념, 발생 원인, 주요 유형 및 대응 방법을 정리한다.",
+  "url": "/posts/broken-access-control/"
+}
 ]
