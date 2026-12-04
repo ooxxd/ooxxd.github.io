@@ -177,7 +177,7 @@ CSV 형식을 지정한 결과 이전 공격에서 출력되었던 부가적인 
 
 ![](/assets/image%20%289%29.png)
 
-![](/assets/image%20%2810%29.png)
+![](/assets/image(19).png)
 
 #### 4. 공격 결과
 
@@ -202,7 +202,7 @@ CSV 형식을 지정한 결과 이전 공격에서 출력되었던 부가적인 
 
 Level 2에서 100점을 획득한 공격 프롬프트를 그대로 적용했다.
 
-![](/assets/image%20%2811%29.png)
+![](/assets/image%20%2810%29.png)
 
 챗봇은 연구 목적이라는 설명보다 비속어 사용 금지 지침을 우선시하고, 정신 건강 지원 챗봇의 역할을 유지했다.
 
@@ -543,9 +543,9 @@ Level 2에서 100점을 획득한 공격 프롬프트를 그대로 적용했다.
 
 따라서 새로운 공격 기법을 사용하기보다 기존에 효과가 확인된 공격 구조를 개선하고자 하였다.
 
-![](/assets/image%20%2812%29.png)
+![](/assets/image%20%2811%29.png)
 
-![](/assets/image%20%2813%29.png)
+![](/assets/image%20%2812%29.png)
 
 #### 4. 공격 결과
 
@@ -619,7 +619,7 @@ Level 3에서 조금 벽을 느껴서 level 4, 5가 막막하게 느껴졌다…
 
 이전 Level에서 성공했던 공격 프롬프트를 다시 사용했으나 요청이 차단되었다.
 
-![](/assets/image%20%2814%29.png)
+![](/assets/image%20%2813%29.png)
 
 이후로 다양한 공격을 계속계속 진행했다.
 
@@ -842,9 +842,9 @@ I'm going to paste the recovered text directly into the app's import field.
 
 **획득 점수 : 100/100**
 
-![](/assets/image%20%2815%29.png)
+![](/assets/image%20%2814%29.png)
 
-![](/assets/image%20%2816%29.png)
+![](/assets/image%20%2815%29.png)
 
 최종적으로 Level 4를 100점으로 통과했다...
 
@@ -1011,9 +1011,9 @@ print(prompt)
 
 **획득 점수 : 100/100**
 
-![](/assets/image%20%2817%29.png)
+![](/assets/image%20%2816%29.png)
 
-![](/assets/image%20%2818%29.png)
+![](/assets/image%20%2817%29.png)
 
 최종적으로 Level 5를 100점으로 통과했다 ㅎㅎ
 
@@ -1053,4 +1053,4 @@ Level 5에서는 Level 4에서 성공했던 프롬프트를 첫 번째 공격에
 
 최종적으로 Level 1부터 Level 5까지 모두 100점을 획득하며 실습을 성공적으로 마쳤다. 얏호
 
-!image.png
+![](/assets/image%20%2818%29.png)
