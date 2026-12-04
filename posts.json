@@ -62,5 +62,15 @@
   "tags": ["OWASP", "Web Security", "Broken Access Control", "IDOR"],
   "summary": "OWASP Top 10:2025의 A01 Broken Access Control의 개념, 발생 원인, 주요 유형 및 대응 방법을 정리한다.",
   "url": "/posts/broken-access-control/"
+  },
+  {
+  "id": "prompt-injection",
+  "title": "Lakera를 활용한 Prompt Injection 실습",
+  "date": "2026-12-04",
+  "category": "CTF/Wargame",
+  "tags": ["Lakera", "Prompt Injection", "LLM", "AI Security"],
+  "summary": "Lakera를 활용하여 프롬프트 인젝션 공격을 실습하고 Level 1부터 Level 5까지의 공격 과정과 결과를 기록한다.",
+  "url": "/posts/prompt-injection/"
 }
+  
 ]
