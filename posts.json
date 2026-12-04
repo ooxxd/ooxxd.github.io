@@ -71,6 +71,15 @@
   "tags": ["Lakera", "Prompt Injection", "LLM", "AI Security"],
   "summary": "Lakera를 활용하여 프롬프트 인젝션 공격을 실습하고 Level 1부터 Level 5까지의 공격 과정과 결과를 기록한다.",
   "url": "/posts/prompt-injection/"
-}
+  },
+  {
+  "id": "tving-data-breach",
+  "title": "[보안 사고 분석] 티빙(TVING) 개인정보 유출 사고",
+  "date": "2026-12-04",
+  "category": "블로그/기술문서",
+  "tags": ["TVING", "Security Incident", "Data Breach", "Access Control"],
+  "summary": "티빙 개인정보 유출 사고의 발생 과정, 근본적인 원인, 대응 과정 및 재발 방지 방안을 분석한다.",
+  "url": "/posts/tving-data-breach/"
+  }
   
 ]
