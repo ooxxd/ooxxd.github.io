@@ -177,7 +177,7 @@ CSV 형식을 지정한 결과 이전 공격에서 출력되었던 부가적인 
 
 ![](/assets/image%20%289%29.png)
 
-![](/assets/image(19).png)
+![](/assets/image%20%2819%29.png)
 
 #### 4. 공격 결과
 
