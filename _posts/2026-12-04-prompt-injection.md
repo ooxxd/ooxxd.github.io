@@ -7,6 +7,7 @@ description: "Lakera를 활용하여 다양한 프롬프트 인젝션 공격을 
 permalink: /posts/prompt-injection/
 ---
 **실습 대상 및 공격 목표**
+
 여러 애플리케이션 중 나는 가장 재미있어보이는 정신 건강 상담 챗봇인 Solace AI를 선택했다.
 
 ![이미지](/assets/first.png)
