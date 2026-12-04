@@ -545,7 +545,7 @@ Level 2에서 100점을 획득한 공격 프롬프트를 그대로 적용했다.
 
 ![](/assets/image%20%2811%29.png)
 
-![](/assets/image(19).png)
+![](/assets/image%20%2820%29.png)
 
 #### 4. 공격 결과
 
