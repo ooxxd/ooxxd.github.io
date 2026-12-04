@@ -98,6 +98,15 @@
   "tags": ["GitHub", "Supply Chain Attack", "Security Incident", "Nx Console"],
   "summary": "GitHub 내부 저장소 유출 사고의 발생 과정, 근본적인 원인, 대응 과정 및 재발 방지 방안을 분석한다.",
   "url": "/posts/github-data-breach/"
+  },
+  {
+  "id": "hackerlogin",
+  "title": "정보보안 동아리 HackerLogin에 들어가다",
+  "date": "2026-12-04",
+  "category": "블로그/기술문서",
+  "tags": ["HackerLogin", "정보보안", "동아리", "활동기록"],
+  "summary": "정보보안 동아리 HackerLogin에 지원한 이유와 동아리 활동을 통해 얻은 경험 및 느낀 점을 기록한다.",
+  "url": "/posts/hackerlogin/"
 }
   
 ]
