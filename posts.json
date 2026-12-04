@@ -116,6 +116,15 @@
   "tags": ["HackerLogin", "CTF", "Web Security", "문제출제"],
   "summary": "HackerLogin 신입생 선발 CTF의 웹 문제 제작 과정과 출제 경험을 통해 배운 점을 기록한다.",
   "url": "/posts/ctf-challenge-creation/"
+  },
+  {
+  "id": "study-reflection",
+  "title": "지금까지의 활동을 돌아보며",
+  "date": "2026-12-04",
+  "category": "블로그/기술문서",
+  "tags": ["CTF", "정보보안", "자기주도학습", "성장", "활동기록"],
+  "summary": "지금까지의 정보보안 활동을 돌아보며 부족했던 점과 앞으로의 학습 방향 및 개선 계획을 기록한다.",
+  "url": "/posts/study-reflection/"
 }
   
 ]
